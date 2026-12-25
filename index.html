@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f1eb">
+  <meta name="description" content="Makeup by Jasmina offers bridal makeup, certified airbrush makeup and hairstyling in Malappuram, Kerala, with international bridal bookings and travel availability.">
+  <title>Makeup by Jasmina | Bridal Makeup & Hair Artist</title>
+  <link rel="preload" as="image" href="https://sanjeev2206.github.io/makeup_by_jasmina/jasmina%201.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#35201f;--muted:#75645e;--cream:#f8f1eb;--paper:#fffdf9;--rose:#8f3d45;--gold:#b38b52;--line:#e8dcd2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}.topline{background:#2c2521;color:#f9f3eb;text-align:center;padding:10px 16px;font-size:10px;letter-spacing:2.5px;text-transform:uppercase}
+    header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:rgba(255,253,249,.96);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(232,222,212,.7);backdrop-filter:blur(12px)}
+    .brand{display:flex;flex-direction:column;line-height:1}.brand strong{font-family:"Playfair Display",serif;font-size:23px;font-weight:500;letter-spacing:1.5px}.brand span{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-top:7px}
+    nav{display:flex;align-items:center;gap:30px}nav a{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#514840}nav a:hover{color:var(--rose)}.nav-cta,.button{background:var(--ink);color:white;padding:14px 22px;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;transition:.25s}.nav-cta:hover,.button:hover{background:var(--rose);transform:translateY(-2px)}
+    .hero{min-height:650px;height:min(760px,calc(100vh - 105px));display:grid;grid-template-columns:1fr 1fr;align-items:center;background:var(--cream)}.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:70px 10% 70px 14%;position:relative}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);font-weight:700}.hero h1{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(48px,5.6vw,78px);line-height:1.08;margin:22px 0 20px;max-width:570px}.hero h1 em{color:var(--rose);font-weight:400}.hero p{font-size:14px;line-height:1.9;color:var(--muted);max-width:410px;margin:0 0 30px}.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.text-link{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:7px}.hero-photo{position:relative;width:100%;height:min(650px,calc(100vh - 150px));min-height:480px;background:var(--cream);overflow:hidden}.hero-photo img{width:100%;height:100%;position:absolute;inset:0;display:block;object-fit:contain;object-position:center center}.hero-photo:after{content:"";position:absolute;inset:18px;border:1px solid rgba(179,139,82,.35);pointer-events:none}
+    .intro{padding:100px 8%;text-align:center;max-width:1000px;margin:auto}.intro h2,.section-head h2{font-family:"Playfair Display",serif;font-size:clamp(34px,4vw,49px);font-weight:400;line-height:1.2;margin:16px 0}.intro p{color:var(--muted);font-size:14px;line-height:2;max-width:680px;margin:0 auto}.ornament{color:var(--gold);letter-spacing:8px;font-size:16px}
+    .services{background:var(--cream);padding:90px 8% 100px}.section-head{text-align:center;margin:0 auto 48px}.section-head p{font-size:13px;color:var(--muted);line-height:1.8}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1180px;margin:auto}.service{background:var(--paper);padding:36px 30px 32px;text-align:center;border:1px solid var(--line)}.service .num{font-family:"Playfair Display",serif;color:var(--gold);font-size:26px}.service h3{font-family:"Playfair Display",serif;font-size:24px;font-weight:400;margin:17px 0 12px}.service p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
+    .portfolio{padding:100px 8%}.gallery{display:grid;grid-template-columns:1.1fr .9fr 1fr;grid-template-rows:260px 260px;gap:14px;max-width:1180px;margin:auto}.gallery img{height:100%;transition:transform .5s}.gallery figure{margin:0;overflow:hidden;background:#e6d8cc}.gallery figure:hover img{transform:scale(1.04)}.gallery .tall{grid-row:span 2}.gallery .wide{grid-column:span 2}
+
+    .work-section{background:var(--cream);padding:92px 0 96px;overflow:hidden}
+    .work-section .section-head{padding:0 7%;margin-bottom:34px}
+    .work-carousel-wrap{position:relative;max-width:1440px;height:500px;margin:0 auto;padding:0 7%;perspective:1400px;overflow:hidden}
+    .work-carousel{position:relative;width:100%;height:100%;overflow:visible;display:block;touch-action:pan-y}
+    .work-card{position:absolute;left:50%;top:50%;width:min(310px,68vw);height:430px;min-height:0;overflow:hidden;transform:translate(-50%,-50%);transform-origin:center center;background:var(--paper);border:1px solid var(--line);padding:9px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;box-shadow:0 16px 38px rgba(53,32,31,.14);border-radius:5px;transition:transform .65s cubic-bezier(.2,.75,.25,1),opacity .65s ease,filter .65s ease;will-change:transform,opacity;backface-visibility:hidden}
+    .instagram-preview{position:relative;flex:1;min-height:0;width:100%;display:block;padding:0;text-align:center;background:#eaded5;border:1px solid rgba(179,139,82,.28);color:var(--ink);overflow:hidden}
+    .instagram-preview img{width:100%;height:100%;object-fit:cover;display:block;background:#eaded5}.instagram-preview:after{content:'VIEW ON INSTAGRAM ↗';position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:10px 13px;background:rgba(53,32,31,.88);color:#fff;font-size:8px;letter-spacing:1.2px;white-space:nowrap}.instagram-preview:hover:after{background:var(--rose)}
+    .work-card.is-active{z-index:5;opacity:1;filter:none;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
+    .work-card.is-prev{z-index:4;opacity:.94;filter:saturate(.9);transform:translate(calc(-50% - 205px),-50%) scale(.84) rotateY(9deg)}
+    .work-card.is-next{z-index:4;opacity:.94;filter:saturate(.9);transform:translate(calc(-50% + 205px),-50%) scale(.84) rotateY(-9deg)}
+    .work-card.is-far-prev{z-index:2;opacity:.72;transform:translate(calc(-50% - 360px),-50%) scale(.68) rotateY(13deg);pointer-events:none}
+    .work-card.is-far-next{z-index:2;opacity:.72;transform:translate(calc(-50% + 360px),-50%) scale(.68) rotateY(-13deg);pointer-events:none}
+    .work-card.is-hidden{z-index:0;opacity:0;transform:translate(-50%,-50%) scale(.5);pointer-events:none}
+    .work-controls{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;pointer-events:none;padding:0 1%}
+    .work-arrow{pointer-events:auto;border:1px solid var(--line);background:rgba(255,253,249,.94);color:var(--rose);width:52px;height:52px;border-radius:50%;font-size:27px;cursor:pointer;box-shadow:0 5px 18px rgba(53,32,31,.12);transition:.2s}
+    .work-arrow:hover{background:var(--ink);color:white}
+    .work-note{text-align:center;color:var(--muted);font-size:11px;line-height:1.7;margin:18px auto 0;padding:0 8%;max-width:680px}
+    .about{display:grid;grid-template-columns:1fr 1fr;background:var(--cream);min-height:520px}.about-photo{min-height:480px}.about-photo img{height:100%}.about-copy{padding:75px 12%;display:flex;flex-direction:column;justify-content:center}.about-copy h2{font-family:"Playfair Display",serif;font-size:clamp(36px,4vw,50px);font-weight:400;margin:16px 0}.about-copy p{font-size:13px;line-height:2;color:var(--muted);margin:0 0 25px}
+    .quote{padding:100px 8%;text-align:center}.quote blockquote{font-family:"Playfair Display",serif;font-size:clamp(25px,3.2vw,39px);line-height:1.45;font-weight:400;max-width:820px;margin:22px auto}.quote small{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+    .booking{background:#302823;color:#fffaf4;padding:85px 8%;text-align:center}.booking h2{font-family:"Playfair Display",serif;font-size:clamp(38px,4vw,54px);font-weight:400;margin:16px 0}.booking p{color:#d4c7bc;font-size:13px;line-height:1.8;margin:0 auto 28px}.booking .button{background:#f4e9df;color:#302823}.booking .button:hover{background:var(--rose);color:white}
+    footer{padding:34px 8%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#211c19;color:#e9dfd5}footer .brand strong{font-size:19px}footer .brand span{color:#bdb0a5}footer p,footer a{font-size:10px;letter-spacing:1px;color:#c9bdb2}
+    @media(max-width:800px){.work-section{padding:72px 0}.work-carousel-wrap{height:440px;padding:0 3%}.work-card{width:min(280px,70vw);height:390px}.work-card.is-prev{transform:translate(calc(-50% - 135px),-50%) scale(.78) rotateY(8deg)}.work-card.is-next{transform:translate(calc(-50% + 135px),-50%) scale(.78) rotateY(-8deg)}.work-card.is-far-prev{transform:translate(calc(-50% - 235px),-50%) scale(.62) rotateY(12deg)}.work-card.is-far-next{transform:translate(calc(-50% + 235px),-50%) scale(.62) rotateY(-12deg)}.work-arrow{width:42px;height:42px;font-size:23px}.work-section .section-head{padding:0 6%}header{height:70px;padding:0 5%}.brand strong{font-size:19px}nav{gap:14px}nav a:not(.nav-cta){display:none}.nav-cta{padding:12px 14px;font-size:9px}.hero{height:auto;min-height:0;grid-template-columns:1fr}.hero-copy{padding:75px 8% 65px}.hero h1{font-size:56px}.hero-photo{height:480px;min-height:0;grid-row:1}.hero-photo:after{inset:12px}.intro{padding:75px 8%}.services,.portfolio{padding:75px 6%}.service-grid{grid-template-columns:1fr;gap:12px}.service{padding:28px 22px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px}.gallery .tall{grid-row:span 2}.gallery .wide{grid-column:span 2}.about{grid-template-columns:1fr}.about-photo{height:390px;min-height:0}.about-copy{padding:65px 8%}.quote{padding:75px 8%}.booking{padding:70px 7%}}
+    @media(max-width:420px){.hero h1{font-size:47px}.hero-photo{height:390px}.hero-actions{gap:18px}.gallery{grid-template-rows:170px 170px 170px;gap:9px}}
+  </style>
+</head>
+<body>
+  <div class="topline">For every celebration, every tradition, every beautiful you</div>
+  <header>
+    <a class="brand" href="#home" aria-label="Bride and Beyond home"><strong>MAKEUP BY JASMINA</strong><span>Makeup Artist · Hair Stylist</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">Our story</a>
+      <a class="nav-cta" href="https://www.instagram.com/makeup_by_jasmina__/" target="_blank" rel="noopener">Enquire now ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">Bridal makeup · Malappuram, Kerala</span>
+        <h1>Every bride deserves<br><em>a signature glow.</em></h1>
+        <p>Certified makeup artistry, airbrush techniques and thoughtful hairstyling for your most special celebrations. Based in Malappuram and open to travel for bridal bookings across India and internationally.</p>
+        <div class="hero-actions"><a class="button" href="https://www.instagram.com/brideandbeyond_by_manvi/" target="_blank" rel="noopener">Book your bridal look</a><a class="text-link" href="#portfolio">Explore our work</a></div>
+      </div>
+      <div class="hero-photo"><img src="https://sanjeev2206.github.io/bride-and-beyond_by_manvi/bride%20and%20bridal.webp" alt="Bride in an elegant wedding look" width="1200" height="1500" fetchpriority="high" decoding="async"></div>
+    </section>
+    <section class="intro">
+      <div class="ornament">✧ &nbsp; ✧ &nbsp; ✧</div><span class="eyebrow">Welcome to Makeup by Jasmina</span>
+      <h2>Your beauty, your style, <em>your moment.</em></h2>
+      <p>Makeup by Jasmina is led by certified makeup artists and hair stylists. With expertise in bridal and airbrush makeup, the team creates personalised looks that complement your features, outfit and occasion. Available for bookings in Malappuram, destination weddings and international bridal events.</p>
+    </section>
+    <section class="services" id="services">
+      <div class="section-head"><span class="eyebrow">Our expertise</span><h2>Makeup for your unforgettable moments</h2><p>Professional makeup and hairstyling for brides and special celebrations.</p></div>
+      <div class="service-grid">
+        <article class="service"><div class="num">01</div><h3>Bridal Makeup</h3><p>Personalised bridal looks designed around your features, outfit, traditions and wedding vision.</p></article>
+        <article class="service"><div class="num">02</div><h3>Airbrush Makeup</h3><p>Certified airbrush makeup artistry for a refined, camera-ready finish on your special day.</p></article>
+        <article class="service"><div class="num">03</div><h3>Hair Styling</h3><p>Professional hairstyling to complete your bridal look and complement your chosen style.</p></article>
+        <article class="service"><div class="num">04</div><h3>Destination Bridal Bookings</h3><p>Open to travel for destination weddings and international bridal bookings.</p></article>
+      </div>
+    </section>
+    <section class="work-section" id="portfolio">
+      <div class="section-head"><span class="eyebrow">Makeup artistry · Bridal transformations</span><h2>A glimpse of our work</h2><p>Explore selected bridal makeup and hairstyling looks from Makeup by Jasmina.</p></div>
+      <div class="work-carousel-wrap">
+        <div class="work-carousel" id="workCarousel" aria-label="Makeup by Jasmina Instagram portfolio carousel">
+
+        <article class="work-card">
+          <a class="instagram-preview" href="https://www.instagram.com/p/DcQplJdzepq/?hl=en" target="_blank" rel="noopener" aria-label="View Makeup by Jasmina Instagram post 1"><img src="https://www.instagram.com/p/DcQplJdzepq/media/?size=m" alt="Makeup by Jasmina portfolio look 1" loading="lazy" decoding="async" width="320" height="400"></a>
+        </article>
+
+        <article class="work-card">
+          <a class="instagram-preview" href="https://www.instagram.com/p/DgNJrbPlUQn/?hl=en" target="_blank" rel="noopener" aria-label="View Makeup by Jasmina Instagram post 2"><img src="https://www.instagram.com/p/DgNJrbPlUQn/media/?size=m" alt="Makeup by Jasmina portfolio look 2" loading="lazy" decoding="async" width="320" height="400"></a>
+        </article>
+
+        <article class="work-card">
+          <a class="instagram-preview" href="https://www.instagram.com/p/DgVAxQHTyMF/?hl=en" target="_blank" rel="noopener" aria-label="View Makeup by Jasmina Instagram post 3"><img src="https://www.instagram.com/p/DgVAxQHTyMF/media/?size=m" alt="Makeup by Jasmina portfolio look 3" loading="lazy" decoding="async" width="320" height="400"></a>
+        </article>
+
+        <article class="work-card">
+          <a class="instagram-preview" href="https://www.instagram.com/p/DgDLbM2E4BD/?hl=en" target="_blank" rel="noopener" aria-label="View Makeup by Jasmina Instagram post 4"><img src="https://www.instagram.com/p/DgDLbM2E4BD/media/?size=m" alt="Makeup by Jasmina portfolio look 4" loading="lazy" decoding="async" width="320" height="400"></a>
+        </article>
+
+        <article class="work-card">
+          <a class="instagram-preview" href="https://www.instagram.com/p/DeZGVZ3I_VY/?hl=en" target="_blank" rel="noopener" aria-label="View Makeup by Jasmina Instagram post 5"><img src="https://www.instagram.com/p/DeZGVZ3I_VY/media/?size=m" alt="Makeup by Jasmina portfolio look 5" loading="lazy" decoding="async" width="320" height="400"></a>
+        </article>
+
+        <article class="work-card">
+          <a class="instagram-preview" href="https://www.instagram.com/p/DfXU-hmzXNU/?hl=en" target="_blank" rel="noopener" aria-label="View Makeup by Jasmina Instagram post 6"><img src="https://www.instagram.com/p/DfXU-hmzXNU/media/?size=m" alt="Makeup by Jasmina portfolio look 6" loading="lazy" decoding="async" width="320" height="400"></a>
+        </article>
+
+        <article class="work-card">
+          <a class="instagram-preview" href="https://www.instagram.com/p/DdGELLPTb6k/?hl=en" target="_blank" rel="noopener" aria-label="View Makeup by Jasmina Instagram post 7"><img src="https://www.instagram.com/p/DdGELLPTb6k/media/?size=m" alt="Makeup by Jasmina portfolio look 7" loading="lazy" decoding="async" width="320" height="400"></a>
+        </article>
+        </div>
+        <div class="work-controls">
+          <button class="work-arrow" type="button" aria-label="Previous posts" id="workPrev">‹</button>
+          <button class="work-arrow" type="button" aria-label="Next posts" id="workNext">›</button>
+        </div>
+      </div>
+      <p class="work-note">Select any image to open the original Instagram post.</p>
+      <p style="text-align:center;margin:24px 0 0"><a class="text-link" href="https://www.instagram.com/brideandbeyond_by_manvi/" target="_blank" rel="noopener">Follow @makeup_by_jasmina__ ↗</a></p>
+    </section>
+    <section class="about" id="about">
+      <div class="about-photo"><img src="https://sanjeev2206.github.io/makeup_by_jasmina/jasmina%202.jpg" alt="Beauty portrait" width="900" height="1200" loading="lazy" decoding="async"></div>
+      <div class="about-copy"><span class="eyebrow">Meet the artists</span><h2>Beauty artistry by sisters.</h2><p>Makeup by Jasmina is a sister-led beauty team based in Malappuram, Kerala. Certified in makeup artistry, airbrush makeup and hairstyling, the artists bring care and creativity to every bridal look. They welcome bookings from across India and are open to international travel.</p><a class="text-link" href="https://www.instagram.com/brideandbeyond_by_manvi/" target="_blank" rel="noopener">Meet us on Instagram ↗</a></div>
+    </section>
+    <section class="quote"><div class="ornament">✧</div><blockquote>“A little artistry, a lot of confidence, and a look that feels like you.”</blockquote><small>Makeup by Jasmina · Malappuram</small></section>
+    <section class="booking">
+      <span class="eyebrow" style="color:#d6b99a">Your bridal journey begins here</span><h2>Let’s create your signature look.</h2><p>For bridal makeup, airbrush artistry, hairstyling and destination bookings, get in touch with our team.<br>Based in Malappuram, Kerala · Open to travel internationally.</p><a class="button" href="https://www.instagram.com/brideandbeyond_by_manvi/" target="_blank" rel="noopener">Enquire on Instagram ↗</a>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#home"><strong>MAKEUP BY JASMINA</strong><span>Makeup Artist · Hair Stylist</span></a>
+    <p>Malappuram, Kerala, India · Bridal Makeup & Hair</p>
+    <a href="https://www.instagram.com/brideandbeyond_by_manvi/" target="_blank" rel="noopener">@makeup_by_jasmina__ ↗</a>
+    <p>© <span id="year">2026</span> Makeup by Jasmina. All rights reserved.</p>
+  </footer>
+  <a class="floating-instagram" href="https://www.instagram.com/makeup_by_jasmina__/?hl=en" target="_blank" rel="noopener" aria-label="Contact Makeup by Jasmina on Instagram">Instagram ↗</a>
+  <style>.floating-instagram{position:fixed;right:20px;bottom:22px;z-index:1000;background:#8f3d45;color:#fff;padding:14px 19px;border-radius:999px;font:600 11px "DM Sans",sans-serif;letter-spacing:.5px;box-shadow:0 5px 20px rgba(40,25,20,.22);transition:transform .2s}.floating-instagram:hover{transform:translateY(-3px)}@media(max-width:520px){.floating-instagram{right:12px;bottom:14px;padding:12px 16px}}</style>
+  <script>
+    (function () {
+      const carousel = document.getElementById('workCarousel');
+      if (!carousel) return;
+
+      const cards = Array.from(carousel.querySelectorAll('.work-card'));
+      const prev = document.getElementById('workPrev');
+      const next = document.getElementById('workNext');
+      const count = cards.length;
+      if (!count) return;
+
+      // Fractional progress makes the coverflow glide continuously instead
+      // of jumping to the next card on a timer.
+      let progress = 0;
+      let lastFrame = 0;
+      let touchStartX = 0;
+      let lastActive = -1;
+      const speed = 0.27; // cards per second: quicker continuous glide, about 3.7s per card
+
+      function render() {
+        const centre = Math.floor(progress) % count;
+        if (centre !== lastActive) {
+          cards.forEach(function (card, index) {
+            const isCentre = index === centre;
+            card.setAttribute('aria-hidden', isCentre ? 'false' : 'true');
+            card.inert = !isCentre;
+          });
+          lastActive = centre;
+        }
+
+        cards.forEach(function (card, index) {
+          let offset = index - progress;
+          while (offset > count / 2) offset -= count;
+          while (offset < -count / 2) offset += count;
+
+          const distance = Math.abs(offset);
+          const direction = Math.sign(offset);
+          const x = direction * (distance <= 1 ? 205 * distance : 205 + 155 * (distance - 1));
+          const scale = distance <= 1 ? 1 - 0.16 * distance : Math.max(0.48, 0.84 - 0.16 * (distance - 1));
+          const opacity = Math.max(0, 1 - distance * 0.19);
+          const rotation = direction * (distance <= 1 ? -9 * distance : -9 - 4 * Math.min(distance - 1, 1));
+          const visible = distance < 3;
+
+          card.style.transition = 'none';
+          card.style.transform = 'translate(-50%, -50%) translateX(' + x + 'px) scale(' + scale + ') rotateY(' + rotation + 'deg)';
+          card.style.opacity = visible ? String(opacity) : '0';
+          card.style.filter = distance < 0.6 ? 'none' : 'saturate(' + Math.max(0.55, 1 - distance * 0.12) + ')';
+          card.style.zIndex = String(Math.max(0, 10 - Math.round(distance * 2)));
+          card.style.pointerEvents = distance < 0.55 ? 'auto' : 'none';
+        });
+      }
+
+      function move(step) {
+        progress = (progress + step + count) % count;
+        render();
+      }
+
+      function animate(time) {
+        if (!lastFrame) lastFrame = time;
+        const delta = Math.min((time - lastFrame) / 1000, 0.05);
+        lastFrame = time;
+
+        if (!document.hidden) {
+          progress = (progress + speed * delta) % count;
+          render();
+        }
+        requestAnimationFrame(animate);
+      }
+
+      if (prev) prev.addEventListener('click', function () { move(-1); });
+      if (next) next.addEventListener('click', function () { move(1); });
+
+      carousel.addEventListener('touchstart', function (event) {
+        touchStartX = event.changedTouches[0].clientX;
+      }, { passive: true });
+
+      carousel.addEventListener('touchend', function (event) {
+        const delta = event.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(delta) > 40) move(delta < 0 ? 1 : -1);
+      }, { passive: true });
+
+      render();
+      requestAnimationFrame(animate);
+    })();
+  </script>
+</body>
+</html>
