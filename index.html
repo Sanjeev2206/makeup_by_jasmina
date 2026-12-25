@@ -43,7 +43,47 @@
     .booking{background:#302823;color:#fffaf4;padding:85px 8%;text-align:center}.booking h2{font-family:"Playfair Display",serif;font-size:clamp(38px,4vw,54px);font-weight:400;margin:16px 0}.booking p{color:#d4c7bc;font-size:13px;line-height:1.8;margin:0 auto 28px}.booking .button{background:#f4e9df;color:#302823}.booking .button:hover{background:var(--rose);color:white}
     footer{padding:34px 8%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#211c19;color:#e9dfd5}footer .brand strong{font-size:19px}footer .brand span{color:#bdb0a5}footer p,footer a{font-size:10px;letter-spacing:1px;color:#c9bdb2}
     .location-section{padding:90px 8%;background:var(--paper)}.map-frame{max-width:1180px;height:390px;margin:0 auto;border:1px solid var(--line);padding:8px;background:#fff}.map-frame iframe{width:100%;height:100%;border:0;display:block}.map-link{text-align:center;margin:22px 0 0}.travel-note{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#d6b99a}
-    @media(max-width:1050px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}\n    @media(max-width:800px){.location-section{padding:70px 6%}.map-frame{height:320px;padding:5px}.work-section{padding:72px 0}.work-carousel-wrap{height:440px;padding:0 3%}.work-card{width:min(280px,70vw);height:390px}.work-card.is-prev{transform:translate(calc(-50% - 135px),-50%) scale(.78) rotateY(8deg)}.work-card.is-next{transform:translate(calc(-50% + 135px),-50%) scale(.78) rotateY(-8deg)}.work-card.is-far-prev{transform:translate(calc(-50% - 235px),-50%) scale(.62) rotateY(12deg)}.work-card.is-far-next{transform:translate(calc(-50% + 235px),-50%) scale(.62) rotateY(-12deg)}.work-arrow{width:42px;height:42px;font-size:23px}.work-section .section-head{padding:0 6%}header{height:70px;padding:0 5%}.brand strong{font-size:19px}nav{gap:14px}nav a:not(.nav-cta){display:none}.nav-cta{padding:12px 14px;font-size:9px}.hero{height:auto;min-height:0;grid-template-columns:1fr}.hero-copy{padding:75px 8% 65px}.hero h1{font-size:56px}.hero-photo{height:480px;min-height:0;grid-row:1}.hero-photo:after{inset:12px}.intro{padding:75px 8%}.services,.portfolio{padding:75px 6%}.service-grid{grid-template-columns:1fr;gap:12px}.service{padding:28px 22px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px}.gallery .tall{grid-row:span 2}.gallery .wide{grid-column:span 2}.about{grid-template-columns:1fr}.about-photo{height:390px;min-height:0}.about-copy{padding:65px 8%}.quote{padding:75px 8%}.booking{padding:70px 7%}}
+    @media(max-width:1050px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:800px){.location-section{padding:70px 6%}.map-frame{height:320px;padding:5px}.work-section{padding:72px 0}.work-carousel-wrap{height:440px;padding:0 3%}.work-card{width:min(280px,70vw);height:390px}.work-card.is-prev{transform:translate(calc(-50% - 135px),-50%) scale(.78) rotateY(8deg)}.work-card.is-next{transform:translate(calc(-50% + 135px),-50%) scale(.78) rotateY(-8deg)}.work-card.is-far-prev{transform:translate(calc(-50% - 235px),-50%) scale(.62) rotateY(12deg)}.work-card.is-far-next{transform:translate(calc(-50% + 235px),-50%) scale(.62) rotateY(-12deg)}.work-arrow{width:42px;height:42px;font-size:23px}.work-section .section-head{padding:0 6%}header{height:70px;padding:0 5%}.brand strong{font-size:19px}nav{gap:14px}nav a:not(.nav-cta){display:none}.nav-cta{padding:12px 14px;font-size:9px}.hero{height:auto;min-height:0;grid-template-columns:1fr}.hero-copy{padding:75px 8% 65px}.hero h1{font-size:56px}.hero-photo{height:480px;min-height:0;grid-row:1}.hero-photo:after{inset:12px}.intro{padding:75px 8%}.services,.portfolio{padding:75px 6%}.service-grid{grid-template-columns:1fr;gap:12px}.service{padding:28px 22px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px}.gallery .tall{grid-row:span 2}.gallery .wide{grid-column:span 2}.about{grid-template-columns:1fr}.about-photo{height:390px;min-height:0}.about-copy{padding:65px 8%}.quote{padding:75px 8%}.booking{padding:70px 7%}}
+    html,body{max-width:100%;overflow-x:hidden}
+    @media(max-width:600px){
+      .topline{font-size:8px;letter-spacing:1.3px;padding:9px 10px}
+      header{height:auto;min-height:68px;padding:12px 4%;gap:10px}
+      .brand{min-width:0;max-width:58%}
+      .brand strong{font-size:clamp(15px,4.4vw,19px);letter-spacing:1px;white-space:nowrap}
+      .brand span{font-size:7px;letter-spacing:1.7px}
+      nav{gap:0;flex:0 0 auto}
+      .nav-cta{padding:11px 12px;font-size:8px;letter-spacing:1px;white-space:nowrap}
+      .hero{display:flex;flex-direction:column;height:auto;min-height:0}
+      .hero-photo{order:0;width:100%;height:clamp(300px,95vw,410px);min-height:0}
+      .hero-copy{order:1;width:100%;padding:48px 7% 52px}
+      .hero h1{font-size:clamp(39px,10vw,48px);line-height:1.12;margin:16px 0}
+      .hero p{font-size:13px;line-height:1.8}
+      .hero-actions{align-items:flex-start;gap:16px}
+      .intro{padding:58px 7%}
+      .services,.portfolio{padding:58px 6%}
+      .section-head{margin-bottom:30px}
+      .section-head h2,.intro h2{font-size:34px}
+      .service-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+      .service{padding:25px 20px}
+      .service h3{font-size:22px}
+      .gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:150px 150px 150px;gap:8px}
+      .work-section{padding:58px 0}
+      .work-carousel-wrap{height:370px;padding:0 2%;overflow:hidden}
+      .work-card{width:min(250px,74vw);height:330px}
+      .work-arrow{width:36px;height:36px;font-size:20px}
+      .work-controls{padding:0 2px}
+      .about{display:flex;flex-direction:column}
+      .about-photo{height:300px;min-height:0}
+      .about-copy{padding:48px 7%}
+      .quote{padding:58px 7%}
+      .booking{padding:55px 7%}
+      .booking h2{font-size:36px}
+      .location-section{padding:58px 5%}
+      .map-frame{height:280px;padding:4px}
+      footer{padding:28px 7%;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+      .floating-instagram{right:12px;bottom:12px;padding:11px 14px}
+    }
     @media(max-width:420px){.hero h1{font-size:47px}.hero-photo{height:390px}.hero-actions{gap:18px}.gallery{grid-template-rows:170px 170px 170px;gap:9px}}
   </style>
 </head>
